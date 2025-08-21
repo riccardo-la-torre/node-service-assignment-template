@@ -1,0 +1,40 @@
+{
+  "name": "service-assignment-template",
+  "version": "1.0.0",
+  "description": "Project boilerplate for a node service assignment",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon ./src/index.ts",
+    "test": "jest --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/riccardo-la-torre/node-service-assignment-template.git"
+  },
+  "author": "Riccardo La Torre",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/riccardo-la-torre/node-service-assignment-template/issues"
+  },
+  "homepage": "https://github.com/riccardo-la-torre/node-service-assignment-template#readme",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/jest": "^30.0.0",
+    "@types/supertest": "^6.0.3",
+    "@typescript-eslint/eslint-plugin": "^8.40.0",
+    "@typescript-eslint/parser": "^8.40.0",
+    "eslint": "^9.33.0",
+    "eslint-config-prettier": "^10.1.8",
+    "jest": "^30.0.5",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2",
+    "supertest": "^7.1.4",
+    "ts-jest": "^29.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
